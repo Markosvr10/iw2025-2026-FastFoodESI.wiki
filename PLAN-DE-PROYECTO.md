@@ -4,7 +4,7 @@ Somos un grupo de estudiantes del Grado en Ingeniería Informática de la Univer
 
 # **INTEGRANTES Y ROLES:**
 
-**Luis Taracena** – __Scrum Master:_ coordina el equipo, facilita las reuniones y gestiona el seguimiento del proyecto.
+**Luis Taracena** – _Scrum Master:_ coordina el equipo, facilita las reuniones y gestiona el seguimiento del proyecto.
 
 **Salvador Moreno** – _Product Owner:_ define los requisitos funcionales y vela por la satisfacción del cliente.
 
@@ -13,4 +13,27 @@ Somos un grupo de estudiantes del Grado en Ingeniería Informática de la Univer
 
 # **HERRAMIENTAS:**
 Para organizarnos y trabajar de forma eficiente, usaremos las siguientes herramientas:
+
 **GitHub:** repositorio del código, ocumentar en la _wiki_ y gestionar tareas con _issues_ (bugs, mejoras y pendientes).
+
+**Visual Studio Code:** como entorno principal de desarrollo.
+
+**Figma:** para diseñar las interfaces y prototipos.
+
+_Tecnologías principales:_
+
+_**Java 17 / Spring Framework 6**_ para el backend.
+
+_**Vaadin 24+**_ para la interfaz web.
+
+_**Git**_ como sistema de control de versiones.
+
+# **OBJETIVOS DE PROYECTO:**
+-Crear un sistema de gestión integral para locales de comida rápida que permita gestionar pedidos, menús, inventario y cobros.
+
+-Ofrecer una versión base gratuita y libre que sea reutilizable para distintos negocios.
+
+-Desarrollar módulos personalizados según las necesidades del cliente (por ejemplo, integración con Bizum o selección de ingredientes).
+
+# **FRECUENCIA DE REUNIONES:**
+El grupo se reunirá una vez por semana durante las clases prácticas de la asignatura de Ingeniería Web. Se harán reuniones extras en caso de entregas o imprevistos.
