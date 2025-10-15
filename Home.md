@@ -1,6 +1,6 @@
 # **¿QUIENES SOMOS?:**
 
-Somos un grupo de estudiantes del Grado en Ingeniería Informática de la Universidad de Cádiz (UCA). Nuestro objetivo es desarrollar un software libre para la gestión de restaurantes de comida rápida (pizzerías, kebabs, hamburgueserías, etc.), con posibilidad de personalización y módulos opcionales adaptados a cada cliente.
+Somos un grupo de estudiantes del Grado en Ingeniería Informática de la Universidad de Cádiz (UCA). Nuestro objetivo es desarrollar un software libre para la gestión de restaurantes de comida rápida (pizzerías, kebabs, hamburgueserías, etc), con posibilidad de personalización y módulos opcionales adaptados a cada cliente.
 
 # **INTEGRANTES Y ROLES:**
 
@@ -14,11 +14,11 @@ Somos un grupo de estudiantes del Grado en Ingeniería Informática de la Univer
 # **HERRAMIENTAS:**
 Para organizarnos y trabajar de forma eficiente, usaremos las siguientes herramientas:
 
-**GitHub:** repositorio del código, ocumentar en la _wiki_ y gestionar tareas con _issues_ (bugs, mejoras y pendientes).
+**GitHub:** repositorio del código, documentar en la _wiki_ y gestionar tareas con _issues_ (bugs, mejoras y pendientes).
 
-**Visual Studio Code:** como entorno principal de desarrollo.
+**Visual Studio Code:** entorno principal de desarrollo.
 
-**Figma:** para diseñar las interfaces y prototipos.
+**Figma:** diseñar las interfaces y prototipos.
 
 _Tecnologías principales:_
 
