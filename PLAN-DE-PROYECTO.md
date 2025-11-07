@@ -10,6 +10,8 @@ Somos un grupo de estudiantes del Grado en Ingeniería Informática de la Univer
 
 **Marcos Vicente** – _Arquitecto de Software:_ diseña la estructura del sistema y toma decisiones técnicas clave.
 
+**Alvaro Griñón** – _Gestor de Integración:_ gestiona base de datos y coordinación entre módulos.
+
 
 # **HERRAMIENTAS:**
 Para organizarnos y trabajar de forma eficiente, usaremos las siguientes herramientas:
