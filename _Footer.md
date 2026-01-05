@@ -29,4 +29,4 @@ El sistema recibe entradas de **Clientes (Online)** y **Camareros (Presencial)**
 Los **Cocineros** y **Encargados de Barra** notifican al sistema cuando un producto está listo. El sistema cambia automáticamente el estado del pedido para su entrega.
 
 ###  Gestión Administrativa
-El **Administrador** realiza operaciones de mantenimiento (CRUD): crear, consultar, actualizar o borrar sobre el catálogo de productos y el registro de empleados, asegurando el buen funcionamiento del negocio.![alt](url)
+El **Administrador** realiza operaciones de mantenimiento (CRUD): crear, consultar, actualizar o borrar sobre el catálogo de productos y el registro de empleados, asegurando el buen funcionamiento del negocio.
