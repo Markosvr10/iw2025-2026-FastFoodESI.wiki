@@ -20,7 +20,9 @@
 
 ### Paneles Empleados
 ![Paneles Empleados](https://github.com/user-attachments/assets/5d9cf00b-50e5-476d-b3da-f1f3240aebaa)
+![PanelEmp2](https://github.com/user-attachments/assets/857b6b95-953d-4930-ab33-b472d703cc0e)
 
 ### Panel Cliente
 ![PanelCliente](https://github.com/user-attachments/assets/6d8df67a-1160-4966-80b2-2ebac0fd5803)
+
 
