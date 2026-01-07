@@ -22,5 +22,5 @@
 ![Paneles Empleados](https://github.com/user-attachments/assets/5d9cf00b-50e5-476d-b3da-f1f3240aebaa)
 
 ### Panel Cliente
-*(Pendiente de adjuntar imagen)*
+![PanelCliente](https://github.com/user-attachments/assets/6d8df67a-1160-4966-80b2-2ebac0fd5803)
 
